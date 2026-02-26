@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Exploring LessWrong</title>
+  <link rel="stylesheet" href="lw-data/style.css">
+</head>
+<body>
+
+  <h1>Exploring the LessWrong Frontpage</h1>
+  <p style="text-align: center;"> The map may not be the territory, but it's still nice to have a map.</p>
+  <div class="section-text">
+    <h2> Topic map </h2>
+    <p> 
+        This is an exploratory analysis of LessWrong front page posts, from
+        January 2006 to December 2025. Let's begin with the centerpiece, 
+        a <em>topic datamap</em> of frontpage posts:
+    </p>
+    <p style="font-size: 14px;color:#7a6f65; margin-bottom: -1.5rem;"> Drag to resposition, +/- to zoom, click a post to open it in a new tab. </p>
+  </div>
+
+  <!-- Datamapplot -->
+  <iframe
+    src="lw-data/datamapplot.html"
+    class="plot-frame"
+    width="100%"
+    height="700"
+    scrolling="no">
+  </iframe>
+
+  <!-- Text block -->
+  <div class="section-text">
+    <p>
+        In the datamap, each point represents a single frontpage post. To
+        plot posts as points, we first use an embedding model
+        (<a href="https://huggingface.co/google/embeddinggemma-300m">gemma-300m</a>)
+        to embed each post as a 768-dimensional vector. Then, we use the 
+        dimension-reduction algorithm UMAP to reduce them to 2-dimensions.
+
+        In principle, the embedding model arranges points so that <u>their 
+        distance can be used as a measure of how <em>semantically similar</em>
+        the corresponding posts are</u>. UMAP tries to find the 2d arrangement of
+        points that bests preserves these distances. Thus, the two axes of 
+        our datamap are <em>semantic</em> axes, measuring the meaning of posts.
+    </p>
+    <p>
+        In addition to plotting the points, we want to find the topics of
+        discussion on LessWrong. A topic is a group of posts with related 
+        meaning, meaning they show up in a datamap as clusters of points. Thus
+        we can use a clustering algorithm similar to HDBSCAN to group
+        posts into a hierarchy of topics. Then, we used the 
+        <a href="https://toponymy.readthedocs.io/en/latest/index.html">Toponymy</a>
+        python library to create LLM-generated (Claude 3 Haiku) names for each topic. 
+        Here is the topic tree in a 'table-of-contents' format:
+    </p>
+      <iframe
+        src="lw-data/topic_tree.html"
+        class="plot-frame"
+        width="820"
+        height="400"
+        scrolling="yes">
+    </iframe>
+    <p>
+        In the datamap, the colour of each post indicates its topic. Similar colours suggest
+        similar topics. For extra detail,
+        the area of each point is scaled by the total vote score of the post.
+    </p>
+    <h2>The frontpage over time</h2>
+    <p>
+        One problem with a datamap, is that it doesn't incorporate temporal
+        information (<a href="https://temporal-mapper.readthedocs.io/en/latest/index.html">yet</a>).
+        So let's turn our attention to the evolution of the front page over the years. 
+        The first thing I look at for any dataset is the number of documents over time:
+    </p>
+  </div>
+
+  <!-- Single centered Plotly plot -->
+  <iframe
+    src="lw-data/posts_growth.html"
+    class="plot-frame"
+    width="100%"
+    height="500"
+    scrolling="no">
+  </iframe>
+
+  <!-- More text -->
+  <div class="section-text">
+    <p>
+        If you're a relative newcomer to LessWrong like me, your first question
+        is probably <em>What happened in 2017?</em> The answer is the launch of
+        LessWrong 2.0, the site we're familiar with today. My second question
+        is <em>Why did posts dip in 2024?</em>, to which I have no answer.
+    </p>
+    <p>
+        Next lets look at the prominence of various topics over time. Here are 
+        the posts over time for each of the topic-level topics in our topic hierarchy: 
+    </p>
+  </div>
+  <iframe
+    src="lw-data/topic_growth_over_time.html"
+    class="plot-frame"
+    width="100%"
+    height="500"
+    scrolling="yes">
+  </iframe>
+  </div>
+    <p>
+      This figure clearly shows how much the website's focus shifted to AI safety from 
+      2022 onwards. It also shows the limitations of unsupervised data analysis,
+      as there are supposedly a couple of posts on COVID-19 Modeling and Analysis <em> before 2019</em>.
+    </p>
+
+    <p>
+        I've always felt that rationalists can be long-winded, so I next 
+        decided to plot the average length of posts over time. I also
+        thought the average number of comments may be an interesting metric:
+    </p>
+  </div>
+
+  <!-- Two side-by-side plots -->
+  <div class="side-by-side">
+    <iframe src="lw-data/avg_length.html"  height="450" scrolling="no"></iframe>
+    <iframe src="lw-data/avg_comments.html" height="450" scrolling="no"></iframe>
+  </div>
+
+  <div class="section-text">
+    <p>
+        For the post lengths, we have a slow trend of posts getting 
+        longer over time. Sept-Nov 2016 is a crazy outlier here, but this bin turns 
+        out to only contain one post: 
+        <a href="https://www.lesswrong.com/posts/LTtNXM9shNM9AC2mp/superintelligence-faq">
+          Superintelligence FAQ
+        </a> by Scott Alexander. There are 195 posts with over 100k characters, and 
+        the longest post is <a href="https://www.lesswrong.com/posts/zvTFERkqkhYNsk7cL/voting-results-for-the-2022-review">
+        Voting Results for the 2022 Review</a> with 390915 characters.
+    </p>
+    <p>
+        As for the comments, the obvious trend is that posts have far fewer
+        comments on average today. My guess would be that in the 2010s there
+        was a stronger forum culture, where posts were treated more like
+        threads with longer discussions taking place. It's also possible 
+        that the comment format changed between LessWrong 1 and 2 in 
+        such a way that the migrated data from LessWrong 1 isn't comparable
+        to the modern data.
+    </p>
+    <h2>Authors</h2>
+    <p>
+      Finally, let's focus in on authors. We can start by finding the most prominent authors
+      by aggregating stats for each of the 3997 unique front-page posters and sticking
+      everything in a table.
+    </p>
+  </div>
+  <iframe
+    src="lw-data/author_df.html"
+    class="plot-frame"
+    width="820"
+    height="500"
+    scrolling="no">
+  </iframe>
+  <div class="section-text">
+    <p>
+      It probably doesn't surprise you that Eliezer Yudkowsky is the first ranked
+      in number of posts and total votes. I want to be able to see what a given
+      author likes to post about. Let's sort each author's posts by topic and 
+      display it in a pie chart; we can use the top-level or bottom level topics.
+    </p>
+  Input an author: <input type="text" id="author-input" placeholder="Eliezer Yudkowsky" oninput="updateChart()">
+  <label>
+    <input type="radio" name="layer" value="top" checked onchange="updateChart()"> Top-level topics
+  </label>
+  <label>
+    <input type="radio" name="layer" value="bottom" onchange="updateChart()"> Bottom-level topics
+  </label>
+  <div id="author-chart"></div>
+  </div>
+  <div class="section-text">
+    <h2>Anticipated Questions</h2>
+      <details>
+      <summary>Why did you only use frontpage posts/can you use more posts/comments/etc?</summary>
+      <div>
+        <p> 
+          The amount of data I can process is limited by four factors. 
+          First, grabbing lots of data from the LessWrong API is 
+          a bit slow because I am getting throttled pretty heavily. I 
+          also don't want to annoy the LW admins by spamming requests. 
+          Second, I have to run neural embeddings on each article, which 
+          I am doing in free-tier Google Colab. 
+          Third, I have to pay Anthropic for the credits to read 
+          topic summaries and generate topic names. (Although this 
+          costed less than $1 so I think we can scale up a bit without issue.)
+          Lastly, all the analysis data is embedded into this webpage, 
+          and in my experience large datamaps (e.g. all of ArXiV) can get 
+          very laggy on consumer-grade computers.
+        </p>
+      </div>
+    </details>
+    <details>
+      <summary>Why are so many articles unlabelled?</summary>
+      <div>
+        <p> 
+          The density-based clusterer I am using assigns each 
+          article logits for each possible cluster, but only 
+          keeps labels that it is confident about. This is 
+          important for the topic representation step, as you 
+          want to make sure each topic has a clear focus for 
+          the LLM generation step. 
+
+          There is a Bayesian label propagation algorithm 
+          that you can use to propagate labels from labeled 
+          articles to nearby unlabelled articles.
+        </p>
+      </div>
+    </details>
+  </div>
+</body>
+<script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+<script>
+  let authorData = {};
+  fetch('lw-data/author_data.json')
+    .then(r => r.json())
+    .then(data => {
+        authorData = data;
+        updateChart();
+      });
+
+  function updateChart() {
+    const input = document.getElementById('author-input').value.trim();
+    const layer = document.querySelector('input[name="layer"]:checked').value;
+    const div = document.getElementById('author-chart');
+
+    const matches = Object.keys(authorData).filter(a =>
+      a.toLowerCase().includes(input.toLowerCase())
+    );
+
+    if (matches.length === 0 || input === '') {
+      Plotly.purge(div);
+      return;
+    }
+
+    const author = matches.find(a => a.toLowerCase() === input.toLowerCase()) || matches[0];
+    const topics = authorData[author][layer];
+
+    Plotly.newPlot(div, [{
+      type: 'pie',
+      labels: Object.keys(topics),
+      values: Object.values(topics),
+    }], {
+      title: { text: author },
+      paper_bgcolor: '#f8f4ee',
+      margin: { l: 20, r: 20, t: 40, b: 20 },
+    }).then(() => {
+      if (Object.keys(topics).includes('Unlabelled')) {
+        Plotly.relayout(div, { hiddenlabels: ['Unlabelled'] });
+      }
+    });
+  }
+</script>
+</html>

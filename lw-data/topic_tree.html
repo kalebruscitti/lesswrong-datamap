@@ -1,0 +1,760 @@
+<div class="topic-tree">
+    <style>
+        .topic-tree ul {
+            list-style-type: none;
+            padding-left: 25px;
+            margin-top: 5px;
+        }
+        .topic-tree li {
+            list-style-type: none;
+            margin-bottom: 3px;
+            position: relative;
+            padding-left: 15px;
+        }
+        .topic-tree li::before {
+            position: absolute;
+            left: 0;
+            top: 0.15em;
+            font-size: 0.9em;
+            width: 1em;
+            text-align: center;
+            color: #555;
+        }
+        .topic-tree li.leaf-node::before {
+            content: '□';
+        }
+        .topic-tree li.branch-node > details > summary {
+            cursor: pointer;
+            display: inline-block;
+            list-style: none;
+            margin-left: -15px;
+            padding-left: 15px;
+            position: relative;
+        }
+        .topic-tree li.branch-node > details > summary::-webkit-details-marker {
+             display: none;
+        }
+        .topic-tree li.branch-node > details > summary::before {
+            content: '▼';
+            transform: rotate(-90deg);
+            position: absolute;
+            left: 0;
+            top: 0.15em;
+            font-size: 0.9em;
+            width: 1em;
+            text-align: center;
+            color: #555;
+            transition: transform 0.25s ease-in-out;
+        }
+        .topic-tree li.branch-node > details[open] > summary::before {
+            content: '▼';
+            transform: rotate(0deg);
+            transition: transform 0.25s ease-in-out;
+        }
+        .topic-tree li.branch-node::before {
+             content: '';
+        }
+    </style>
+    <ul>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 900;"><b>Topic Tree</b></summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Miscellaneous LessWrong Frontpage Articles</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Miscellaneous LessWrong Articles Without Dominant Themes</li>
+<li class="leaf-node" style="font-weight: 200;">Lessons from the Bitter Pill of Technological Progress</li>
+<li class="leaf-node" style="font-weight: 200;">Miscellaneous LessWrong articles without clear topical focus</li>
+<li class="leaf-node" style="font-weight: 200;">Reflections on Ugh Fields and Challenges in Rationality Writing</li>
+<li class="leaf-node" style="font-weight: 200;">Miscellaneous LessWrong Frontpage Articles Without Clear Themes</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">COVID-19 Modeling and Analysis</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Genetic Engineering for Human Enhancement</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Genetic Engineering and Reproductive Technologies for Human Enhancement</li>
+<li class="leaf-node" style="font-weight: 200;">Advances in Computational Biology and Biotechnology Applications</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Analysis and Modeling of COVID-19 Transmission Dynamics and Mitigation Strategies</li>
+<li class="leaf-node" style="font-weight: 500;">COVID-19 Pandemic Tracking, Modeling, and Analysis in the United States</li>
+<li class="leaf-node" style="font-weight: 200;">Indoor Air Quality Improvement and Respiratory Health Research</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Forecasting Platforms</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Forecasting platforms and techniques</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Techniques and tools for improving personal prediction accuracy and calibration</li>
+<li class="leaf-node" style="font-weight: 200;">Forecasting, prediction markets, and AI-powered question resolution</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Prediction markets, forecasting, and information aggregation</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Economic Growth, Innovation, and Progress</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Analysis of Efficient Market Hypothesis and Investment Strategies</li>
+<li class="leaf-node" style="font-weight: 200;">Announcements, Opportunities, and Discussions in the Progress Forum Community</li>
+<li class="leaf-node" style="font-weight: 200;">Economic Growth, Innovation, and the Dynamics of Value Creation</li>
+<li class="leaf-node" style="font-weight: 200;">History and Economics of Technological Progress in the Industrial Era</li>
+<li class="leaf-node" style="font-weight: 200;">Trends, Causes, and Future Prospects of Technological and Economic Progress</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Decision Theory</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Bayesian Reasoning and Probabilistic Inference</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Bayesian Epistemology and Statistical Reasoning in Rationality and Cognition</li>
+<li class="leaf-node" style="font-weight: 200;">Probabilistic Reasoning, Bayesian Inference, and Intuitive Explanations</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Formal Approaches to Causal Decision Theory</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Formal Approaches to Counterfactual Reasoning and Decision Theory</li>
+<li class="leaf-node" style="font-weight: 200;">Causal and Functional Decision Theories for Newcomb&#x27;s Problem and Rationality</li>
+<li class="leaf-node" style="font-weight: 200;">Newcomb&#x27;s Paradox and Causal Decision Theory</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Game Theory and Cooperative Bargaining</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Geometric Rationality, Utility Theory, and Impossibility Results in Decision Theory</li>
+<li class="leaf-node" style="font-weight: 200;">Game Theory and Cooperative Bargaining Solutions</li>
+<li class="leaf-node" style="font-weight: 200;">Game Theory Applications to Competitive Interactions and Dilemmas</li>
+
+                </ul>
+            </details>
+        </li>
+        
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Effective Altruism</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Governance, Institutions, and Moral Dilemmas</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Analyses of Organizational Dynamics, Governance, and Moral Dilemmas</li>
+<li class="leaf-node" style="font-weight: 200;">Theories and Analyses of Institutional Dynamics and Policy Change</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Moral Dilemmas and Ethical Reasoning</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Moral Dilemmas, Uncertainty, and Philosophical Perspectives on Ethics</li>
+<li class="leaf-node" style="font-weight: 200;">Consequentialist Ethics and Moral Reasoning in Effective Altruism</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Effective Altruism Strategies and Debates</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Effective Altruism, Animal Welfare, and Charitable Giving Strategies</li>
+<li class="leaf-node" style="font-weight: 200;">Effective Altruism: Optimizing Charitable Giving and Career Choices</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 200;">Effective Altruism Forum Post Summaries and Podcast</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Formal Foundations</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Formal Mathematical Foundations of Computation</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Formalizing Abstractions and Causal Models in Computational Complexity Theory</li>
+<li class="leaf-node" style="font-weight: 200;">Mathematical and Logical Foundations of Causal Inference and Reasoning</li>
+<li class="leaf-node" style="font-weight: 200;">Mathematical Concepts and Techniques in Probabilistic Modeling</li>
+<li class="leaf-node" style="font-weight: 200;">Foundational Mathematical Concepts and Techniques in Topology and Logic</li>
+<li class="leaf-node" style="font-weight: 200;">Formal Systems, Logical Uncertainty, and Mathematical Foundations</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Formal Analysis of Intelligent Agency</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Formal Analysis of Agency, Preferences, and Optimization in AI Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Causal Foundations of Coherent Agency and Safe AGI Development</li>
+<li class="leaf-node" style="font-weight: 200;">Formalizing and Analyzing Goal-Directed Behavior in Intelligent Systems</li>
+
+                </ul>
+            </details>
+        </li>
+        
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Conscious AI</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 500;">Theories and Models of Consciousness and Subjective Experience</li>
+<li class="leaf-node" style="font-weight: 500;">Philosophical and Technical Considerations of Conscious AI and Mind Uploading</li>
+<li class="leaf-node" style="font-weight: 200;">Artificial Intelligence Systems for Automating Wisdom and Philosophy</li>
+<li class="leaf-node" style="font-weight: 200;">Computational models of brain function and consciousness</li>
+<li class="leaf-node" style="font-weight: 200;">Neuroscience-Informed Approaches to Artificial General Intelligence Safety</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Interpretable Feature Extraction in Language Models</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Mechanistic Interpretability of Transformer Language Models and Their Components</li>
+<li class="leaf-node" style="font-weight: 200;">Interpretability and Reverse Engineering of Transformer Language Models</li>
+<li class="leaf-node" style="font-weight: 200;">Interpretable Feature Extraction using Sparse Autoencoders in Language Models</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Emergent Misalignment</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Emergent Misalignment in Large Language Models</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Emergent Misalignment and Deceptive Behavior in Large Language Models</li>
+<li class="leaf-node" style="font-weight: 200;">Advances in AI Alignment Research and Auditing Techniques</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Assessing Emergent AI Behaviors</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Evaluating the Capabilities and Safety Considerations of Large Language Models</li>
+<li class="leaf-node" style="font-weight: 200;">Evaluating and Understanding Behaviors of Large Language Models</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 200;">Emergent Misalignment and Truthful AI in Large Language Models</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Bypassing AI Safety Measures and Jailbreaking Language Models</li>
+<li class="leaf-node" style="font-weight: 200;">Implications of advanced language models as intelligent agents and simulators</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Interpretable and Controllable Language Model Behavior</li>
+<li class="leaf-node" style="font-weight: 200;">Analysis and Implications of Large Language Model Scaling and Performance</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">AI Alignment</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Aligning AI with Human Values</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Designing Cooperative and Aligned Artificial Intelligence Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Formal Analysis of Value Alignment and Concept Learning for Artificial Intelligence</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Ensuring Aligned and Safe AGI</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Techniques for Ensuring Superintelligent AI Behaves Safely and Ethically</li>
+<li class="leaf-node" style="font-weight: 200;">Analyses and Discussions on AI Alignment, Safety, and Capability Progression</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Strategies for Aligning Advanced AI Systems</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Leveraging Superintelligent AI to Assist in Developing Aligned Artificial General Intelligence</li>
+<li class="leaf-node" style="font-weight: 200;">Ongoing Management and Negotiation of Harmonious Human-AI Coexistence</li>
+<li class="leaf-node" style="font-weight: 200;">Strategies for Aligning Artificial General Intelligence with Human Values</li>
+<li class="leaf-node" style="font-weight: 200;">Formal Frameworks and Benchmarks for Verifying AI Alignment with Human Values</li>
+<li class="leaf-node" style="font-weight: 200;">Technical Research and Discussion on AI Alignment and Safety</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques and Strategies for Aligning Advanced AI Systems</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Aligning Superintelligent AI with Humanity</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Aligning Superintelligent AI Systems with Human Interests and Values</li>
+<li class="leaf-node" style="font-weight: 200;">Philosophical Considerations for Aligning Superintelligent AI Systems</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 200;">Strategies for Aligning Superintelligent AI Systems with Human Values</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Safely Developing and Deploying Powerful AI Agents</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Transformative AI Risks</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Existential Risks from Advanced AI</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Communicating the Risks and Benefits of Advanced Artificial Intelligence</li>
+<li class="leaf-node" style="font-weight: 200;">Offense-Defense Dynamics and Uncontrollable AI as Existential Risks</li>
+<li class="leaf-node" style="font-weight: 200;">Catastrophic Risks from Unaligned General AI Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Speculative Scenarios for the Potential Impacts of Advanced Artificial Intelligence</li>
+<li class="leaf-node" style="font-weight: 200;">Risks of advanced artificial intelligence and potential existential threats</li>
+<li class="leaf-node" style="font-weight: 200;">Risks and Implications of Advanced AI Systems and Geopolitics</li>
+<li class="leaf-node" style="font-weight: 200;">Risks and Challenges of Advanced Artificial Intelligence Development</li>
+<li class="leaf-node" style="font-weight: 200;">Risks and Challenges of Developing Transformative Artificial Intelligence</li>
+<li class="leaf-node" style="font-weight: 200;">Analytical Frameworks for Assessing and Reducing Transformative AI Risks</li>
+<li class="leaf-node" style="font-weight: 200;">Analysis of AI Timelines, Risks, and Mitigation Strategies</li>
+<li class="leaf-node" style="font-weight: 200;">Existential Threats from Powerful, Uncontrolled AI Capabilities</li>
+<li class="leaf-node" style="font-weight: 200;">Challenges and Considerations in the Development of Powerful AI Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Existential Risks and Challenges of Advanced Artificial General Intelligence</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Forecasting Timelines for Transformative Artificial General Intelligence</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">AI Safety Research and Community Building</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Fundamentals and Ecosystem of AI Safety and Alignment Research</li>
+<li class="leaf-node" style="font-weight: 200;">Strategies and Frameworks for Developing Safe and Beneficial Advanced AI Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Landscape of current AI governance research and advocacy efforts</li>
+<li class="leaf-node" style="font-weight: 200;">Initiatives and resources for advancing AI safety research and community</li>
+<li class="leaf-node" style="font-weight: 200;">Encouraging Beginner-Friendly Discussions on AGI Safety and Alignment</li>
+<li class="leaf-node" style="font-weight: 200;">AI Safety Research, Effective Altruism, and Community Building</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">LessWrong Community Discussions</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Reflections on Effective Writing and Learning</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Reflections on the Craft and Process of Effective Writing</li>
+<li class="leaf-node" style="font-weight: 200;">Strategies and Techniques for Effective Learning and Self-Improvement</li>
+<li class="leaf-node" style="font-weight: 200;">Personal Reflections on Learning, Writing, and Self-Improvement</li>
+<li class="leaf-node" style="font-weight: 200;">Analyses and Discussions of Prominent LessWrong Articles and Concepts</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">LessWrong Community Discussions and Recommendations</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Techniques for Improving Productivity and Focus</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Techniques for Building Effective Habits and Improving Executive Function</li>
+<li class="leaf-node" style="font-weight: 200;">Strategies and Techniques for Improving Personal Productivity and Focus</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Improving Personal Productivity and Task Management</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Personal Growth</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Strategies for Personal Growth and Goal Achievement</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Practical Advice for Pursuing Goals and Improving Productivity</li>
+<li class="leaf-node" style="font-weight: 200;">Strategies for Overcoming Cognitive Biases and Improving Self-Awareness</li>
+<li class="leaf-node" style="font-weight: 200;">Personal Growth, Skill Development, and Life Optimization Strategies</li>
+<li class="leaf-node" style="font-weight: 200;">Strategies for Achieving Personal Goals and Overcoming Psychological Barriers</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Practical Advice for Improving Personal and Professional Life</li>
+<li class="leaf-node" style="font-weight: 200;">Entrepreneurship, Business Planning, and Career Development Strategies</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 800;">Rationality Discourse</summary>
+                <ul>
+                    
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Cognitive Biases in Rationality and Belief</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Cognitive Biases and Errors in Reasoning Under Uncertainty</li>
+<li class="leaf-node" style="font-weight: 200;">Philosophical and Epistemological Discussions on Belief, Truth, and Rationality</li>
+<li class="leaf-node" style="font-weight: 200;">Cognitive Biases, Heuristics, and Debiasing Techniques in Rationality</li>
+<li class="leaf-node" style="font-weight: 200;">Framing Effects, Cognitive Biases, and Contextual Approaches to Ideas</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Principles and Practices of Productive Rational Discourse</li>
+<li class="leaf-node" style="font-weight: 500;">Reflections on the Pursuit and Limits of Rationality</li>
+<li class="leaf-node" style="font-weight: 500;">Rationality, Discourse, and Behavioral Norms in the LessWrong Community</li>
+<li class="leaf-node" style="font-weight: 200;">Epistemology, Uncertainty, and Rational Belief Formation</li>
+<li class="leaf-node" style="font-weight: 200;">Interpersonal Dynamics, Communication, and Behavioral Change</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Local meetups for the ACX community worldwide</li>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">AI Alignment Newsletter Summaries</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">AI Alignment Newsletter Covering Recent Research and Developments</li>
+<li class="leaf-node" style="font-weight: 200;">Alignment Newsletter Updates and Resources</li>
+<li class="leaf-node" style="font-weight: 200;">Weekly AI Alignment Newsletter Covering Technical and Normative Progress</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Diverse LessWrong Article Summaries</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Preprints, Preprints, and More Preprints: Sharing Early Research</li>
+<li class="leaf-node" style="font-weight: 200;">Summaries and Reviews of LessWrong Frontpage Articles</li>
+<li class="leaf-node" style="font-weight: 200;">Introductions, Feedback, and Discussions on LessWrong Articles</li>
+<li class="leaf-node" style="font-weight: 200;">Diverse Computer Science and Mathematics Research Topics</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Dungeons &amp; Data Science: Interactive Puzzles with Simulated Game Datasets</li>
+<li class="leaf-node" style="font-weight: 500;">Anthropic Reasoning, Paradoxes, and Observer Selection Effects</li>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Longevity Research and Mortality Reflections</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Longevity Research and the Prospects of Radical Life Extension</li>
+<li class="leaf-node" style="font-weight: 200;">Reflections on Mortality, Death, and the Human Experience</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Diverse Rationality &amp; EA Essays</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Miscellaneous posts and projects related to effective altruism and rationality</li>
+<li class="leaf-node" style="font-weight: 200;">Analysis of Population, Housing, and Economic Impacts of Urban Policies</li>
+<li class="leaf-node" style="font-weight: 200;">Analytical Essays on Technology, Economics, and Social Issues</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Strategies for Optimizing Sleep Quality</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Strategies and Experiments for Improving Sleep Quality and Quantity</li>
+<li class="leaf-node" style="font-weight: 200;">Evaluating the Cognitive and Therapeutic Effects of Psychoactive Drugs</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Formal Analysis of Reward Misspecification in Reinforcement Learning Agents</li>
+<li class="leaf-node" style="font-weight: 500;">Evolutionary Theories of Consciousness, Cognition, and Social Behavior</li>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">LessWrong Community Review Processes</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">LessWrong Community Events and Review Processes</li>
+<li class="leaf-node" style="font-weight: 200;">LessWrong Platform Updates and Community Announcements</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">AI Alignment Research and Funding</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Strategies for Mitigating Deceptive Alignment in Advanced AI Systems</li>
+<li class="leaf-node" style="font-weight: 200;">AI alignment research and funding for accelerating progress</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Mechanistic Interpretability of Advanced AI Systems and Techniques</li>
+<li class="leaf-node" style="font-weight: 500;">Theoretical and Algorithmic Foundations of Machine Learning</li>
+<li class="leaf-node" style="font-weight: 500;">Mechanistic Interpretability of Neural Network Representations and Algorithms</li>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Philosophical Perspectives on Quantum Physics</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Philosophical Implications of Quantum Mechanics and Theories of Reality</li>
+<li class="leaf-node" style="font-weight: 200;">Philosophical Perspectives on Physics, Ontology, and Epistemology</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Dissecting Advanced Language AI</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Analyses and Discussions of Large Language Models like GPT-4 and ChatGPT</li>
+<li class="leaf-node" style="font-weight: 200;">Advances in Large Language Models and their Implications</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Speculative Fiction Stories Exploring Unusual Technological and Social Scenarios</li>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Existential Risk and Space Colonization</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Modeling and Analyzing Existential Risk and Astronomical Futures</li>
+<li class="leaf-node" style="font-weight: 200;">Emerging Trends in Space Exploration and Unconventional Technologies</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Evaluating Online Information Reliability</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Analysis and Commentary on Online Media, Fact-Checking, and Information Reliability</li>
+<li class="leaf-node" style="font-weight: 200;">Reflections on Intellectual Discourse, Epistemology, and Conceptual Frameworks</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">AI Safety Practices and Risks</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Risks and Mitigation Strategies for Powerful AI Evaluations and Deployments</li>
+<li class="leaf-node" style="font-weight: 200;">AI Safety Newsletter: Developments in AI Capabilities and Risks</li>
+<li class="leaf-node" style="font-weight: 200;">Cybersecurity Risks and Mitigation Strategies for Emerging AI Systems</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Research on Improving Epistemic Practices and Mass Communication Systems</li>
+<li class="leaf-node" style="font-weight: 500;">Techniques for Ensuring Robust AI Control and Safety Despite Subversion</li>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Epistemology of Scientific Knowledge</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Rationality, Epistemology, and the Interplay of Beliefs and Evidence</li>
+<li class="leaf-node" style="font-weight: 200;">Critiques of Biases and Flaws in Academic Research Practices</li>
+<li class="leaf-node" style="font-weight: 200;">Epistemology, Philosophy of Science, and Norms of Academic Research</li>
+
+                </ul>
+            </details>
+        </li>
+        
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Reasoning, Biases, and Online Discourse</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Reflections on Knowledge, Belief, and Reasoning in Diverse Contexts</li>
+<li class="leaf-node" style="font-weight: 200;">Philosophical Perspectives on Language, Knowledge, and Human Cognition</li>
+<li class="leaf-node" style="font-weight: 200;">Reflections on Biases, Heuristics, and Limitations in Reasoning and Belief Formation</li>
+<li class="leaf-node" style="font-weight: 200;">Rationality, Epistemics, and Online Discussion Dynamics</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 500;">Techniques and Strategies for Effective Digital Minimalism and Focused Learning</li>
+<li class="leaf-node" style="font-weight: 500;">Reimagining and Improving the K-12 Education System</li>
+
+        <li class="branch-node">
+            <details>
+                <summary style="font-weight: 500;">Introspective Essays on Identity and Bias</summary>
+                <ul>
+                    <li class="leaf-node" style="font-weight: 200;">Reflective Introspection on Psychological Patterns and Self-Improvement Strategies</li>
+<li class="leaf-node" style="font-weight: 200;">Essays on identity, emotional labor, and cognitive biases in thinking</li>
+
+                </ul>
+            </details>
+        </li>
+        <li class="leaf-node" style="font-weight: 200;">Podcasts and Papers Exploring AI Catastrophic Risk Mitigation</li>
+<li class="leaf-node" style="font-weight: 200;">Naturalistic Inquiry into Subjective Experiences and Belief Formation</li>
+<li class="leaf-node" style="font-weight: 200;">Evaluating Land Value Tax and Georgist Economic Policies</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Eliciting Latent Knowledge in Predictive AI Models</li>
+<li class="leaf-node" style="font-weight: 200;">Formal Approaches to Ensuring Corrigible AI Behavior</li>
+<li class="leaf-node" style="font-weight: 200;">Harry Potter Fanfiction and Rationality-Inspired Fiction</li>
+<li class="leaf-node" style="font-weight: 200;">Analyzing AI Alignment Strategies and Deceptive Behavior During Training</li>
+<li class="leaf-node" style="font-weight: 200;">Chess AI Capabilities and Algorithmic Insights</li>
+<li class="leaf-node" style="font-weight: 200;">Investigating Dietary and Environmental Factors Influencing Weight Gain and Obesity</li>
+<li class="leaf-node" style="font-weight: 200;">Formal Frameworks for Naturalized Induction and Embedded Agency</li>
+<li class="leaf-node" style="font-weight: 200;">Community-Organized Secular Rituals and Meetups for Rationalist Groups</li>
+<li class="leaf-node" style="font-weight: 200;">Cryonics, Life Insurance, and Considerations for Preserving the Brain</li>
+<li class="leaf-node" style="font-weight: 200;">Measuring and Avoiding Negative Impacts of Advanced AI Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Philosophical Perspectives on Free Will and Determinism</li>
+<li class="leaf-node" style="font-weight: 200;">Practical Preparedness and Financial Resilience in Uncertain Times</li>
+<li class="leaf-node" style="font-weight: 200;">Investigating Transparency and Faithfulness in Chain-of-Thought Reasoning in Language Models</li>
+<li class="leaf-node" style="font-weight: 200;">Risks and Challenges in Aligning Learned Optimization Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Practical Advice for Running Effective Local Community Meetups</li>
+<li class="leaf-node" style="font-weight: 200;">Theoretical Foundations of Reward Learning in Reinforcement AI Systems</li>
+<li class="leaf-node" style="font-weight: 200;">Voting Theory, Methods, and Electoral Systems Analysis</li>
+<li class="leaf-node" style="font-weight: 200;">Debates and Discussions on AI Takeoff Speeds and Discontinuous Progress</li>
+<li class="leaf-node" style="font-weight: 200;">Conceptual Foundations of Artificial General Intelligence and Value Theory</li>
+<li class="leaf-node" style="font-weight: 200;">Exploration and Discussion of Virtues and Character Development</li>
+<li class="leaf-node" style="font-weight: 200;">Reflections on Rationality, Virtue, and the Art of War</li>
+<li class="leaf-node" style="font-weight: 200;">Replacing Guilt, Shame, and Unhelpful Emotional Patterns</li>
+<li class="leaf-node" style="font-weight: 200;">Evaluating AI Capabilities for Completing Long-Term Software Tasks</li>
+<li class="leaf-node" style="font-weight: 200;">Risks and Challenges of Advanced AI Systems and Technological Transformation</li>
+<li class="leaf-node" style="font-weight: 200;">Meditation Practices, Experiences, and Psychological Effects</li>
+<li class="leaf-node" style="font-weight: 200;">Reflections on Optimization, Preferences, and Rational Decision-Making</li>
+<li class="leaf-node" style="font-weight: 200;">Technical Approaches for Aligning Advanced AI Systems with Human Values</li>
+<li class="leaf-node" style="font-weight: 200;">Advances in AI-Powered Software Development and Content Generation</li>
+<li class="leaf-node" style="font-weight: 200;">Trends in Machine Learning Compute, Data, and Algorithmic Efficiency</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Aligning Powerful AI Systems with Human Values</li>
+<li class="leaf-node" style="font-weight: 200;">Parenting Strategies Emphasizing Early Independence and Practical Advice</li>
+<li class="leaf-node" style="font-weight: 200;">Rationality training workshops and resources from the Center for Applied Rationality</li>
+<li class="leaf-node" style="font-weight: 200;">Phenomenology, Consciousness, and the Hard Problem of Perception</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Aligning Large Language Models with Human Preferences</li>
+<li class="leaf-node" style="font-weight: 200;">Optimization, Discovery, and Improvement in Research and Problem-Solving</li>
+<li class="leaf-node" style="font-weight: 200;">Responsible Scaling Policies for Open Source AI Models</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Aligning Complex AI Systems with Intended Objectives</li>
+<li class="leaf-node" style="font-weight: 200;">Strategies for Slowing the Development and Deployment of Transformative AI</li>
+<li class="leaf-node" style="font-weight: 200;">Epistemology, Rationality, and the Map-Territory Distinction</li>
+<li class="leaf-node" style="font-weight: 200;">Interpersonal Dynamics in Romantic and Platonic Relationships</li>
+<li class="leaf-node" style="font-weight: 200;">Discussions on practical rationality, information curation, and effective altruism</li>
+<li class="leaf-node" style="font-weight: 200;">Rationalist Perspectives on Communication, Personality, and Knowledge Acquisition</li>
+<li class="leaf-node" style="font-weight: 200;">Longtermist Perspectives on Existential Risks and Information Hazards</li>
+<li class="leaf-node" style="font-weight: 200;">Discussions and Introductions within the LessWrong Rationalist Community</li>
+<li class="leaf-node" style="font-weight: 200;">Techniques for Aligning Reinforcement Learning Agents with Human Values</li>
+<li class="leaf-node" style="font-weight: 200;">Essays on business models, writing, and the human condition</li>
+<li class="leaf-node" style="font-weight: 200;">Epistemic Status, Uncertainty, and Quantifying Intellectual Capabilities</li>
+<li class="leaf-node" style="font-weight: 200;">Alignment of advanced AI systems with human values and interests</li>
+<li class="leaf-node" style="font-weight: 200;">Existential Risks from Advanced Technologies and AI Alignment</li>
+<li class="leaf-node" style="font-weight: 200;">Analyses and Discussions of the AI 2027 Forecasting Scenario</li>
+<li class="leaf-node" style="font-weight: 200;">Modeling and Mitigating Risks from Transformative Artificial Intelligence</li>
+<li class="leaf-node" style="font-weight: 200;">Overview and Analysis of AI Governance Regulations and Policies</li>
+<li class="leaf-node" style="font-weight: 200;">Existential Risk Mitigation through Effective Altruism and AI Alignment</li>
+<li class="leaf-node" style="font-weight: 200;">Positive Psychology and Strategies for Meaningful Living</li>
+<li class="leaf-node" style="font-weight: 200;">Software Engineering Practices and Challenges in the Workplace</li>
+
+                </ul>
+            </details>
+        </li>
+        </ul></div>
